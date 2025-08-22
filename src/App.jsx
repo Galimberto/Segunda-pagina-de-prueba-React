@@ -1,8 +1,12 @@
 import { useState } from 'react'
 //import './App.css'
 import 'bootstrap/dist/css/bootstrap.min.css'
-import { Nav } from 'react-bootstrap'
+import { Nav } from './components/Nav'
 import { Header } from './components/Header'
+import { Home } from './components/Home'
+import { Footer } from './components/Footer'
+import {Contact} from './components/Contact'
+import {Gallery} from './components/Gallery'
 
 function App() {
   const usuario="Angel Carregal"
@@ -13,7 +17,7 @@ function App() {
     "https://picsum.photos/200/300?random=2",
     "https://picsum.photos/200/300?random=3"
   ]
-  const [seccion, setSeccion] = useState("Inicio")
+  const [seccion, setSeccion] = useState("Galeria")
   const renderContenido=() =>{
     switch(seccion){
       case "Inicio":
@@ -31,6 +35,10 @@ function App() {
     <div className='d-flex flex-column min-vh-100'>
       <Header tipo={tipo} usuario={usuario}/>
       <Nav items={navItems} onSeleccion={setSeccion}/>
+      <main className='flex-grow-1 p-3'>
+        {renderContenido()}
+      </main>
+      <Footer />
     </div>
   )
 }
