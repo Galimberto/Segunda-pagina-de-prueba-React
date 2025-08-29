@@ -1,6 +1,6 @@
 # React + Vite
 
-Construccion de ona pagina web con etiquetas semanticas como:
+Construccion de una pagina web con etiquetas semanticas como:
 footer, head, main, etc y estilos con boostratp-react
 En el directorio src, vamos a crear una carpeta llamada components
 donde organizaremos nuestros componentes.
